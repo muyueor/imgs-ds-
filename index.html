@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071c18">
+  <meta name="description" content="一棵挂满回忆的圣诞树，每一个礼物盒里，都藏着一段想留住的时光。">
+  <title>把此刻留在光里 · 圣诞回忆录</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snowfall" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="回到圣诞回忆录首页">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>
+        <strong>把此刻留在光里</strong>
+        <small>CHRISTMAS MEMORIES</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="#tree">拆礼物</a>
+      <a href="#letter">回忆录</a>
+      <button class="replay-button" id="replayOrbs" type="button">
+        <span aria-hidden="true">↻</span> 重看光球
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="tree" aria-labelledby="hero-title">
+      <div class="winter-sky" aria-hidden="true">
+        <span class="aurora-veil veil-one"></span>
+        <span class="aurora-veil veil-two"></span>
+        <span class="aurora-veil veil-three"></span>
+        <span class="aurora-curtain curtain-one"></span>
+        <span class="aurora-curtain curtain-two"></span>
+        <div class="night-mountains"></div>
+        <div class="lake-mist"></div>
+      </div>
+      <div class="aurora aurora-one" aria-hidden="true"></div>
+      <div class="aurora aurora-two" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A MERRY LITTLE MEMORY · 2026</p>
+        <h1 id="hero-title">把想留住的瞬间，<br><em>挂在圣诞树上</em></h1>
+        <p class="hero-lead">两束微光绕过树梢，把一整年的欢喜装进礼物盒。今夜，每一份礼物都为一段回忆而亮。</p>
+
+        <div class="journey" aria-label="开场进度">
+          <div class="journey-step is-active" data-step="orbs">
+            <span class="step-number">01</span>
+            <span><strong>微光相遇</strong><small>两束光球越过树梢</small></span>
+          </div>
+          <div class="journey-line"></div>
+          <div class="journey-step" data-step="star">
+            <span class="step-number">02</span>
+            <span><strong>点亮星芒</strong><small>点击树顶的星芒</small></span>
+          </div>
+          <div class="journey-line"></div>
+          <div class="journey-step" data-step="gifts">
+            <span class="step-number">03</span>
+            <span><strong>礼物上树</strong><small>拆开任意一份回忆</small></span>
+          </div>
+        </div>
+
+        <div class="hero-status" aria-live="polite">
+          <span class="status-dot"></span>
+          <span id="statusText">两束光球正在向树顶飞去…</span>
+          <strong id="hangingCount">36 份礼物</strong>
+        </div>
+      </div>
+
+      <div class="tree-scene-wrap" id="treeSceneWrap">
+        <div class="tree-stage" id="treeStage" aria-label="一棵可以旋转并挂满礼物盒的圣诞树">
+          <div class="scene-floor" aria-hidden="true"></div>
+          <div class="scene-halo" aria-hidden="true"></div>
+          <div class="tree-world">
+            <canvas class="gift-scene" id="giftScene" width="700" height="760" aria-label="一棵挂满礼物盒的圣诞树"></canvas>
+            <img class="tree-render tree-fallback" src="renders/christmas-tree-web.png" alt="" aria-hidden="true">
+            <div class="gift-constellation gift-access" id="giftConstellation" aria-label="树上的回忆礼物"></div>
+          </div>
+
+          <div class="star-wrap">
+            <button class="star-button" id="starButton" type="button" disabled aria-label="点亮星芒，让礼物挂上圣诞树">
+              <span class="star-rays" aria-hidden="true"></span>
+              <span class="star-shape" aria-hidden="true"></span>
+              <span class="star-burst" aria-hidden="true"></span>
+            </button>
+            <span class="star-hint" id="starHint">点击星芒<br><small>让礼物上树</small></span>
+          </div>
+
+          <div class="tree-caption" id="treeCaption">
+            <span>THE GIFT TREE</span>
+            <strong>36 段时光 · 等你拆开</strong>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#letter" aria-label="向下阅读回忆录">
+        <span>向下，读一封写给时光的信</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="memoir" id="letter" aria-labelledby="letter-title">
+      <div class="memoir-glow" aria-hidden="true"></div>
+      <div class="section-inner">
+        <div class="chapter-mark" aria-hidden="true">
+          <span>CHAPTER</span>
+          <strong>01</strong>
+        </div>
+        <p class="section-kicker">A LETTER TO OUR LITTLE MOMENTS</p>
+        <h2 id="letter-title">有些日子不必盛大，<br><em>只要被记得，就会发光。</em></h2>
+        <div class="letter-layout">
+          <div class="letter-copy">
+            <p class="drop-cap">这一年，我们在很多平常的时刻里，留下了不平常的证据。有一顿冒着热气的饭，有一块终于亮起来的电路板，有傍晚抬头撞见的晚霞，也有屏幕两端一句熟悉的“再来一局”。</p>
+            <p>照片会替我们记住那些容易溜走的细节：当时的光、手里的温度，还有坐在身边的人。它们被装进树下的礼物盒，又在星芒亮起时，一份一份挂上枝头。</p>
+            <p>圣诞树会慢慢旋转，礼物也会转到新的角度。愿每一次拆开，都像重新回到那个瞬间——原来我们曾这样认真地生活，这样开心地并肩。</p>
+            <div class="letter-sign">
+              <span>写给所有舍不得忘记的瞬间</span>
+              <strong>Merry Christmas</strong>
+            </div>
+          </div>
+
+          <aside class="memory-card" aria-label="回忆关键词">
+            <div class="card-star" aria-hidden="true">✦</div>
+            <p>MEMORY INDEX</p>
+            <h3>这一年，被我们<br>好好收下的</h3>
+            <ul>
+              <li><span>01</span><strong>人间烟火</strong><small>热饭、晚霞与相聚</small></li>
+              <li><span>02</span><strong>并肩时刻</strong><small>同一片战场上的默契</small></li>
+              <li><span>03</span><strong>认真生活</strong><small>作品、代码与柔软日常</small></li>
+            </ul>
+            <button class="back-to-tree" id="backToTree" type="button">回到树下，再拆一份礼物 <span aria-hidden="true">↑</span></button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="wish" aria-labelledby="wish-title">
+      <div class="wish-ornament wish-left" aria-hidden="true">✧</div>
+      <div class="wish-ornament wish-right" aria-hidden="true">✧</div>
+      <p>TO EVERY MOMENT WE KEEP</p>
+      <h2 id="wish-title">愿每一次想起，<br>心里都有一盏灯亮着。</h2>
+      <div class="wish-divider" aria-hidden="true"><span></span><b>✦</b><span></span></div>
+      <p class="wish-note">愿你平安、快乐，也愿所有珍贵的故事，都被温柔地保存。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>CHRISTMAS MEMORY BOOK · 2026</span>
+    <span>把此刻留在光里</span>
+  </footer>
+
+  <div class="viewer" id="viewer" aria-hidden="true">
+    <div class="viewer-backdrop" data-close-viewer></div>
+    <div class="viewer-toolbar">
+      <div class="viewer-counter"><strong id="viewerCurrent">01</strong><span>/</span><span id="viewerTotal">36</span></div>
+      <button class="viewer-close" type="button" data-close-viewer aria-label="关闭照片">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="viewer-stage" role="dialog" aria-modal="true" aria-labelledby="photoTitle">
+      <div class="opened-gift" id="openedGift" aria-hidden="true">
+        <div class="opened-bow"><i></i><i></i></div>
+        <div class="opened-lid"></div>
+        <div class="opened-base"></div>
+        <div class="opened-ribbon opened-ribbon-v"></div>
+        <div class="opened-ribbon opened-ribbon-h"></div>
+      </div>
+
+      <figure class="photo-frame" id="photoFrame">
+        <div class="photo-image-wrap">
+          <img id="photoImage" src="" alt="">
+          <span class="photo-loading" aria-hidden="true"></span>
+          <span class="photo-tape tape-left" aria-hidden="true"></span>
+          <span class="photo-tape tape-right" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <span class="photo-index" id="photoIndex">GIFT 01</span>
+          <div>
+            <h2 id="photoTitle"></h2>
+            <p id="photoCaption"></p>
+          </div>
+        </figcaption>
+      </figure>
+
+      <button class="viewer-arrow viewer-prev" id="prevPhoto" type="button" aria-label="上一张照片">
+        <span aria-hidden="true">←</span><small>上一份</small>
+      </button>
+      <button class="viewer-arrow viewer-next" id="nextPhoto" type="button" aria-label="下一张照片">
+        <span aria-hidden="true">→</span><small>下一份</small>
+      </button>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript-note">这份圣诞回忆录需要启用 JavaScript 才能拆开礼物盒。</div>
+  </noscript>
+
+  <script src="memories.js"></script>
+  <script src="assets/tree-data.js"></script>
+  <script src="app.bundle.js"></script>
+</body>
+</html>

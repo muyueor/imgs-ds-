@@ -1,0 +1,582 @@
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+RNA_float_set: NodeSocket.default_value not found.
+Fra:1 Mem:56.10M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fir sprays 1
+Fra:1 Mem:56.10M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fir sprays 2
+Fra:1 Mem:56.10M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fir sprays 3
+Fra:1 Mem:56.81M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fir sprays 4
+Fra:1 Mem:57.57M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 1 box
+Fra:1 Mem:57.57M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 1 horizontal ribbon
+Fra:1 Mem:57.58M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 1 bow left
+Fra:1 Mem:58.53M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 1 bow right
+Fra:1 Mem:58.55M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 2 box
+Fra:1 Mem:58.55M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 2 horizontal ribbon
+Fra:1 Mem:58.57M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 2 bow left
+Fra:1 Mem:58.57M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 3 box
+Fra:1 Mem:58.59M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 3 vertical ribbon
+Fra:1 Mem:58.61M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 3 bow left
+Fra:1 Mem:60.29M (Peak 60.46M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 4 box
+Fra:1 Mem:60.58M (Peak 60.58M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 4 vertical ribbon
+Fra:1 Mem:62.60M (Peak 62.60M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 4 horizontal ribbon
+Fra:1 Mem:63.56M (Peak 63.56M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 4 bow left
+Fra:1 Mem:63.56M (Peak 63.56M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 5 box
+Fra:1 Mem:64.48M (Peak 64.48M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 5 vertical ribbon
+Fra:1 Mem:65.24M (Peak 65.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 5 horizontal ribbon
+Fra:1 Mem:65.26M (Peak 65.26M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 5 bow left
+Fra:1 Mem:65.28M (Peak 65.28M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 5 bow right
+Fra:1 Mem:65.29M (Peak 65.29M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 6 horizontal ribbon
+Fra:1 Mem:65.60M (Peak 65.60M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 6 bow left
+Fra:1 Mem:65.61M (Peak 65.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 6 bow right
+Fra:1 Mem:65.62M (Peak 65.62M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 7 horizontal ribbon
+Fra:1 Mem:66.80M (Peak 66.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 7 bow right
+Fra:1 Mem:66.80M (Peak 66.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 8 box
+Fra:1 Mem:66.82M (Peak 66.82M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 8 horizontal ribbon
+Fra:1 Mem:66.84M (Peak 66.84M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 8 bow right
+Fra:1 Mem:66.84M (Peak 66.84M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 9 vertical ribbon
+Fra:1 Mem:66.86M (Peak 66.86M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 9 horizontal ribbon
+Fra:1 Mem:66.87M (Peak 66.87M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 9 bow left
+Fra:1 Mem:67.59M (Peak 67.59M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 00
+Fra:1 Mem:67.61M (Peak 67.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 01
+Fra:1 Mem:69.22M (Peak 69.22M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 02
+Fra:1 Mem:69.24M (Peak 69.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 03
+Fra:1 Mem:69.26M (Peak 69.26M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 04
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 05
+Fra:1 Mem:70.26M (Peak 70.26M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 06
+Fra:1 Mem:70.26M (Peak 70.26M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 07
+Fra:1 Mem:70.27M (Peak 70.27M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 12
+Fra:1 Mem:70.27M (Peak 70.27M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 05
+Fra:1 Mem:70.28M (Peak 70.27M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 08
+Fra:1 Mem:70.39M (Peak 70.39M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 09
+Fra:1 Mem:70.56M (Peak 70.56M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 11
+Fra:1 Mem:71.33M (Peak 71.33M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 12
+Fra:1 Mem:71.35M (Peak 71.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 00
+Fra:1 Mem:71.35M (Peak 71.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 01
+Fra:1 Mem:71.37M (Peak 71.37M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 02
+Fra:1 Mem:71.37M (Peak 71.37M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 03
+Fra:1 Mem:71.60M (Peak 71.60M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 06
+Fra:1 Mem:71.60M (Peak 71.60M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 08
+Fra:1 Mem:71.90M (Peak 71.90M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 12
+Fra:1 Mem:72.05M (Peak 72.05M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 04
+Fra:1 Mem:72.06M (Peak 72.06M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 05
+Fra:1 Mem:72.49M (Peak 72.49M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 07
+Fra:1 Mem:72.77M (Peak 72.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 08
+Fra:1 Mem:72.77M (Peak 72.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 09
+Fra:1 Mem:73.47M (Peak 73.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 11
+Fra:1 Mem:73.98M (Peak 73.98M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 12
+Fra:1 Mem:73.99M (Peak 73.99M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 00
+Fra:1 Mem:74.00M (Peak 74.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 01
+Fra:1 Mem:74.41M (Peak 74.41M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 02
+Fra:1 Mem:74.57M (Peak 74.57M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 04
+Fra:1 Mem:74.64M (Peak 74.64M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 05
+Fra:1 Mem:74.48M (Peak 74.64M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 07
+Fra:1 Mem:74.38M (Peak 74.64M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 08
+Fra:1 Mem:74.38M (Peak 74.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 09
+Fra:1 Mem:74.39M (Peak 74.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 10
+Fra:1 Mem:74.39M (Peak 74.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 11
+Fra:1 Mem:74.39M (Peak 74.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 12
+Fra:1 Mem:74.40M (Peak 74.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 00
+Fra:1 Mem:74.40M (Peak 74.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 04
+Fra:1 Mem:75.16M (Peak 75.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 05
+Fra:1 Mem:75.16M (Peak 75.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 06
+Fra:1 Mem:75.16M (Peak 75.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 07
+Fra:1 Mem:75.17M (Peak 75.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 08
+Fra:1 Mem:75.17M (Peak 75.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 10
+Fra:1 Mem:75.17M (Peak 75.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 arm 0
+Fra:1 Mem:75.18M (Peak 75.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig
+Fra:1 Mem:75.18M (Peak 75.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 arm 1
+Fra:1 Mem:75.82M (Peak 75.82M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.003
+Fra:1 Mem:76.85M (Peak 76.85M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 arm 2
+Fra:1 Mem:76.85M (Peak 76.85M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.004
+Fra:1 Mem:76.86M (Peak 76.86M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.005
+Fra:1 Mem:76.86M (Peak 76.86M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 arm 3
+Fra:1 Mem:76.87M (Peak 76.87M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.007
+Fra:1 Mem:76.87M (Peak 76.87M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.008
+Fra:1 Mem:76.87M (Peak 76.87M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.009
+Fra:1 Mem:76.88M (Peak 76.88M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.010
+Fra:1 Mem:77.11M (Peak 77.11M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.011
+Fra:1 Mem:77.14M (Peak 77.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 arm 0
+Fra:1 Mem:77.14M (Peak 77.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 arm 1
+Fra:1 Mem:77.14M (Peak 77.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.002
+Fra:1 Mem:77.14M (Peak 77.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.004
+Fra:1 Mem:77.14M (Peak 77.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 arm 4
+Fra:1 Mem:77.15M (Peak 77.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.011
+Fra:1 Mem:77.15M (Peak 77.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.003
+Fra:1 Mem:77.15M (Peak 77.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 arm 2
+Fra:1 Mem:77.16M (Peak 77.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.007
+Fra:1 Mem:76.93M (Peak 77.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.009
+Fra:1 Mem:77.23M (Peak 77.23M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 arm 5
+Fra:1 Mem:77.25M (Peak 77.25M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.010
+Fra:1 Mem:77.70M (Peak 77.70M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.011
+Fra:1 Mem:77.70M (Peak 77.70M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 arm 0
+Fra:1 Mem:77.70M (Peak 77.70M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig
+Fra:1 Mem:77.71M (Peak 77.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.001
+Fra:1 Mem:77.72M (Peak 77.72M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.002
+Fra:1 Mem:77.72M (Peak 77.72M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.003
+Fra:1 Mem:77.28M (Peak 77.72M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.006
+Fra:1 Mem:77.97M (Peak 77.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 arm 4
+Fra:1 Mem:77.95M (Peak 77.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.008
+Fra:1 Mem:77.96M (Peak 77.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.009
+Fra:1 Mem:77.96M (Peak 77.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.010
+Fra:1 Mem:77.96M (Peak 77.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.011
+Fra:1 Mem:77.97M (Peak 77.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 arm 0
+Fra:1 Mem:77.97M (Peak 77.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig
+Fra:1 Mem:77.98M (Peak 77.98M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 arm 2
+Fra:1 Mem:77.98M (Peak 77.98M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.005
+Fra:1 Mem:77.98M (Peak 77.98M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.008
+Fra:1 Mem:77.98M (Peak 77.98M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 arm 5
+Fra:1 Mem:77.99M (Peak 77.99M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.010
+Fra:1 Mem:77.99M (Peak 77.99M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.011
+Fra:1 Mem:78.17M (Peak 78.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 1 left
+Fra:1 Mem:78.17M (Peak 78.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 1 right
+Fra:1 Mem:77.52M (Peak 78.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 1 knot
+Fra:1 Mem:77.54M (Peak 78.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 2 left
+Fra:1 Mem:78.47M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 2 knot
+Fra:1 Mem:78.47M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 3 knot
+Fra:1 Mem:78.48M (Peak 78.48M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 4 right
+Fra:1 Mem:78.49M (Peak 78.49M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold star 01.001
+Fra:1 Mem:79.13M (Peak 79.13M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold star 03.001
+Fra:1 Mem:79.13M (Peak 79.13M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy light string
+Fra:1 Mem:79.13M (Peak 79.13M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold star 05.001
+Fra:1 Mem:79.15M (Peak 79.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 1 cup
+Fra:1 Mem:79.14M (Peak 79.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 2 cup
+Fra:1 Mem:79.15M (Peak 79.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 2 hanger
+Fra:1 Mem:79.16M (Peak 79.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 2 clapper
+Fra:1 Mem:79.17M (Peak 79.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 3 cup
+Fra:1 Mem:79.18M (Peak 79.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 3 hanger
+Fra:1 Mem:79.18M (Peak 79.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 3 clapper
+Fra:1 Mem:79.32M (Peak 79.32M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold garland
+Fra:1 Mem:79.59M (Peak 79.59M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 01
+Fra:1 Mem:79.59M (Peak 79.59M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 02
+Fra:1 Mem:79.59M (Peak 79.59M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 03
+Fra:1 Mem:79.60M (Peak 79.60M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 06
+Fra:1 Mem:79.60M (Peak 79.60M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 08
+Fra:1 Mem:79.61M (Peak 79.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 11
+Fra:1 Mem:79.61M (Peak 79.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 13
+Fra:1 Mem:79.62M (Peak 79.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 15
+Fra:1 Mem:79.62M (Peak 79.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 16
+Fra:1 Mem:79.62M (Peak 79.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 18
+Fra:1 Mem:79.62M (Peak 79.62M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 21
+Fra:1 Mem:79.63M (Peak 79.63M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 23
+Fra:1 Mem:79.63M (Peak 79.63M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 24
+Fra:1 Mem:79.64M (Peak 79.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 26
+Fra:1 Mem:79.64M (Peak 79.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 29
+Fra:1 Mem:79.64M (Peak 79.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 31
+Fra:1 Mem:79.65M (Peak 79.65M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 33
+Fra:1 Mem:79.65M (Peak 79.65M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 36
+Fra:1 Mem:79.66M (Peak 79.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 38
+Fra:1 Mem:79.66M (Peak 79.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 40
+Fra:1 Mem:79.66M (Peak 79.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 41
+Fra:1 Mem:79.67M (Peak 79.67M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 43
+Fra:1 Mem:79.67M (Peak 79.67M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 46
+Fra:1 Mem:79.67M (Peak 79.67M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 49
+Fra:1 Mem:79.68M (Peak 79.68M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 51
+Fra:1 Mem:79.68M (Peak 79.68M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 53
+Fra:1 Mem:79.69M (Peak 79.69M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 54
+Fra:1 Mem:79.69M (Peak 79.69M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 56
+Fra:1 Mem:79.70M (Peak 79.70M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 57
+Fra:1 Mem:79.70M (Peak 79.70M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 58
+Fra:1 Mem:79.71M (Peak 79.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 60
+Fra:1 Mem:79.71M (Peak 79.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 01
+Fra:1 Mem:79.72M (Peak 79.72M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 03
+Fra:1 Mem:79.73M (Peak 79.73M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 04
+Fra:1 Mem:79.73M (Peak 79.73M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 06
+Fra:1 Mem:79.74M (Peak 79.74M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 07
+Fra:1 Mem:79.74M (Peak 79.74M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 08
+Fra:1 Mem:79.75M (Peak 79.75M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 09
+Fra:1 Mem:79.76M (Peak 79.76M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 11
+Fra:1 Mem:79.76M (Peak 79.76M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 12
+Fra:1 Mem:79.76M (Peak 79.76M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 13
+Fra:1 Mem:79.77M (Peak 79.77M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 14
+Fra:1 Mem:79.78M (Peak 79.78M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Christmas star
+Fra:1 Mem:79.78M (Peak 79.78M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Backdrop
+Fra:1 Mem:79.79M (Peak 79.79M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 02
+Fra:1 Mem:79.79M (Peak 79.79M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 03
+Fra:1 Mem:79.79M (Peak 79.79M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 05
+Fra:1 Mem:79.80M (Peak 79.80M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 06
+Fra:1 Mem:79.81M (Peak 79.81M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 07
+Fra:1 Mem:79.81M (Peak 79.81M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 08
+Fra:1 Mem:79.81M (Peak 79.81M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 10
+Fra:1 Mem:79.82M (Peak 79.82M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 11
+Fra:1 Mem:79.83M (Peak 79.83M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 12
+Fra:1 Mem:79.84M (Peak 79.84M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 13
+Fra:1 Mem:79.84M (Peak 79.84M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 16
+Fra:1 Mem:79.85M (Peak 79.85M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 18
+Fra:1 Mem:79.85M (Peak 79.85M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 19
+Fra:1 Mem:79.86M (Peak 79.86M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 20
+Fra:1 Mem:79.86M (Peak 79.86M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 21
+Fra:1 Mem:79.86M (Peak 79.86M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 23
+Fra:1 Mem:79.87M (Peak 79.87M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 24
+Fra:1 Mem:79.88M (Peak 79.88M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 25
+Fra:1 Mem:79.88M (Peak 79.88M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 27
+Fra:1 Mem:79.88M (Peak 79.88M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 28
+Fra:1 Mem:79.89M (Peak 79.89M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 29
+Fra:1 Mem:79.89M (Peak 79.89M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 30
+Fra:1 Mem:79.90M (Peak 79.90M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 31
+Fra:1 Mem:79.90M (Peak 79.90M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 34
+Fra:1 Mem:79.91M (Peak 79.91M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 35
+Fra:1 Mem:79.91M (Peak 79.91M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 36
+Fra:1 Mem:79.92M (Peak 79.92M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 37
+Fra:1 Mem:79.92M (Peak 79.92M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 38
+Fra:1 Mem:79.93M (Peak 79.93M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 39
+Fra:1 Mem:79.93M (Peak 79.93M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Star warm halo
+Fra:1 Mem:79.93M (Peak 79.93M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 43
+Fra:1 Mem:79.93M (Peak 79.93M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 44
+Fra:1 Mem:79.94M (Peak 79.94M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ground pool
+Fra:1 Mem:79.94M (Peak 79.94M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 45
+Fra:1 Mem:79.95M (Peak 79.95M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Green back rim
+Fra:1 Mem:79.95M (Peak 79.95M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 47
+Fra:1 Mem:79.95M (Peak 79.95M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bokeh 48
+Fra:1 Mem:79.96M (Peak 79.96M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 01
+Fra:1 Mem:79.96M (Peak 79.96M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 02
+Fra:1 Mem:79.96M (Peak 79.96M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 03
+Fra:1 Mem:79.97M (Peak 79.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 04
+Fra:1 Mem:79.97M (Peak 79.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 05
+Fra:1 Mem:79.97M (Peak 79.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 06
+Fra:1 Mem:79.97M (Peak 79.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 07
+Fra:1 Mem:79.98M (Peak 79.98M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 08
+Fra:1 Mem:79.98M (Peak 79.98M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 09
+Fra:1 Mem:79.98M (Peak 79.98M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 10
+Fra:1 Mem:79.99M (Peak 79.99M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 12
+Fra:1 Mem:79.99M (Peak 79.99M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 13
+Fra:1 Mem:79.99M (Peak 79.99M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 15
+Fra:1 Mem:80.00M (Peak 80.00M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 14
+Fra:1 Mem:80.00M (Peak 80.00M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 17
+Fra:1 Mem:80.01M (Peak 80.01M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 19
+Fra:1 Mem:80.02M (Peak 80.02M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 20
+Fra:1 Mem:80.03M (Peak 80.03M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 23
+Fra:1 Mem:80.03M (Peak 80.03M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 24
+Fra:1 Mem:80.04M (Peak 80.04M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 26
+Fra:1 Mem:80.04M (Peak 80.04M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 27
+Fra:1 Mem:80.04M (Peak 80.04M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 29
+Fra:1 Mem:80.05M (Peak 80.05M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 30
+Fra:1 Mem:80.05M (Peak 80.05M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 33
+Fra:1 Mem:80.06M (Peak 80.06M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 34
+Fra:1 Mem:80.09M (Peak 80.09M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 35
+Fra:1 Mem:80.09M (Peak 80.09M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 36
+Fra:1 Mem:80.10M (Peak 80.10M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 37
+Fra:1 Mem:80.11M (Peak 80.11M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 40
+Fra:1 Mem:80.12M (Peak 80.12M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 41
+Fra:1 Mem:80.12M (Peak 80.12M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 42
+Fra:1 Mem:80.12M (Peak 80.13M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 45
+Fra:1 Mem:80.13M (Peak 80.13M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 46
+Fra:1 Mem:80.13M (Peak 80.13M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 47
+Fra:1 Mem:80.14M (Peak 80.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 48
+Fra:1 Mem:80.15M (Peak 80.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 50
+Fra:1 Mem:80.15M (Peak 80.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 51
+Fra:1 Mem:80.16M (Peak 80.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 52
+Fra:1 Mem:80.16M (Peak 80.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 53
+Fra:1 Mem:80.16M (Peak 80.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 54
+Fra:1 Mem:80.17M (Peak 80.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snow speck 55
+Fra:1 Mem:80.17M (Peak 80.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Warm key
+Fra:1 Mem:80.18M (Peak 80.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Teal rim
+Fra:1 Mem:80.18M (Peak 80.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Champagne fill
+Fra:1 Mem:80.26M (Peak 80.26M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:63.05M (Peak 80.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:63.05M (Peak 80.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:63.05M (Peak 80.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:63.05M (Peak 80.26M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:63.15M (Peak 80.26M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:63.15M (Peak 80.26M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:63.15M (Peak 80.26M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:63.15M (Peak 80.26M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:63.15M (Peak 80.26M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:63.15M (Peak 80.26M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:63.26M (Peak 80.26M) | Time:00:00.04 | Mem:0.12M, Peak:0.12M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:63.26M (Peak 80.26M) | Time:00:00.04 | Mem:0.12M, Peak:0.12M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:63.26M (Peak 80.26M) | Time:00:00.04 | Mem:0.12M, Peak:0.12M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:63.26M (Peak 80.26M) | Time:00:00.04 | Mem:0.12M, Peak:0.12M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:63.26M (Peak 80.26M) | Time:00:00.04 | Mem:0.12M, Peak:0.12M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:65.74M (Peak 80.26M) | Time:00:00.04 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:65.69M (Peak 80.26M) | Time:00:00.04 | Mem:2.56M, Peak:2.56M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:65.70M (Peak 80.26M) | Time:00:00.04 | Mem:2.56M, Peak:2.56M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:65.70M (Peak 80.26M) | Time:00:00.04 | Mem:10.09M, Peak:10.09M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:65.70M (Peak 80.26M) | Time:00:00.05 | Mem:18.29M, Peak:25.82M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:65.70M (Peak 80.26M) | Time:00:00.05 | Mem:18.29M, Peak:25.82M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:74.29M (Peak 80.26M) | Time:00:00.05 | Mem:18.29M, Peak:25.82M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:74.29M (Peak 80.26M) | Time:00:00.05 | Mem:26.88M, Peak:26.88M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:74.29M (Peak 80.26M) | Time:00:00.05 | Mem:26.88M, Peak:26.88M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:74.29M (Peak 80.26M) | Time:00:00.05 | Mem:26.88M, Peak:26.88M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:74.29M (Peak 80.26M) | Time:00:00.05 | Mem:26.88M, Peak:26.88M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:74.29M (Peak 80.26M) | Time:00:00.05 | Mem:26.88M, Peak:26.88M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:74.29M (Peak 80.26M) | Time:00:00.05 | Mem:26.96M, Peak:26.96M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:74.29M (Peak 80.26M) | Time:00:00.05 | Mem:26.96M, Peak:26.96M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:76.01M (Peak 80.26M) | Time:00:00.06 | Mem:28.68M, Peak:28.68M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:76.01M (Peak 80.26M) | Time:00:00.06 | Mem:28.68M, Peak:28.68M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:76.01M (Peak 80.26M) | Time:00:00.06 | Mem:28.60M, Peak:28.68M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:76.01M (Peak 80.26M) | Time:00:00.06 | Mem:28.69M, Peak:28.69M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:76.01M (Peak 80.26M) | Time:00:00.06 | Mem:28.69M, Peak:28.69M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:76.02M (Peak 80.26M) | Time:00:00.06 | Mem:28.69M, Peak:28.69M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:76.02M (Peak 80.26M) | Time:00:00.06 | Mem:28.69M, Peak:28.69M | Scene, ViewLayer | Sample 0/72
+Fra:1 Mem:167.04M (Peak 167.04M) | Time:00:00.43 | Remaining:00:26.31 | Mem:119.29M, Peak:119.29M | Scene, ViewLayer | Sample 1/72
+Fra:1 Mem:167.04M (Peak 167.04M) | Time:00:25.24 | Remaining:00:02.71 | Mem:119.29M, Peak:119.29M | Scene, ViewLayer | Sample 65/72
+Fra:1 Mem:205.19M (Peak 262.41M) | Time:00:30.97 | Mem:119.29M, Peak:119.29M | Scene, ViewLayer | Sample 72/72
+Fra:1 Mem:205.19M (Peak 262.41M) | Time:00:30.97 | Mem:119.29M, Peak:119.29M | Scene, ViewLayer | Finished
+Fra:1 Mem:87.53M (Peak 262.41M) | Time:00:30.98 | Compositing
+Saved: 'C:\Users\jiapeng\Desktop\imgs\renders\christmas-tree-preview.png'
+Time: 00:31.33 (Saving: 00:00.30)
+
+Fra:1 Mem:64.39M (Peak 64.39M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fir sprays 1
+Fra:1 Mem:64.40M (Peak 64.40M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Tree trunk
+Fra:1 Mem:64.40M (Peak 64.40M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 1 box
+Fra:1 Mem:64.89M (Peak 64.89M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 1 vertical ribbon
+Fra:1 Mem:64.91M (Peak 64.91M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 1 bow left
+Fra:1 Mem:64.91M (Peak 65.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 2 bow right
+Fra:1 Mem:65.15M (Peak 65.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 4 box
+Fra:1 Mem:65.16M (Peak 65.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 4 horizontal ribbon
+Fra:1 Mem:65.17M (Peak 65.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 5 box
+Fra:1 Mem:65.17M (Peak 65.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 6 box
+Fra:1 Mem:66.52M (Peak 66.52M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 6 vertical ribbon
+Fra:1 Mem:66.80M (Peak 66.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 6 bow right
+Fra:1 Mem:66.81M (Peak 66.81M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 7 box
+Fra:1 Mem:66.83M (Peak 66.83M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 7 bow left
+Fra:1 Mem:66.83M (Peak 66.83M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 8 box
+Fra:1 Mem:69.22M (Peak 69.22M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 8 vertical ribbon
+Fra:1 Mem:70.32M (Peak 70.32M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 8 horizontal ribbon
+Fra:1 Mem:70.56M (Peak 70.56M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 8 bow left
+Fra:1 Mem:70.57M (Peak 70.57M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 8 bow right
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 9 box
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 9 vertical ribbon
+Fra:1 Mem:70.81M (Peak 71.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 9 horizontal ribbon
+Fra:1 Mem:70.82M (Peak 71.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gift 9 bow right
+Fra:1 Mem:70.84M (Peak 71.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 01
+Fra:1 Mem:72.15M (Peak 72.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 04
+Fra:1 Mem:72.15M (Peak 72.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 03
+Fra:1 Mem:72.16M (Peak 72.16M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 05
+Fra:1 Mem:72.17M (Peak 72.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 07
+Fra:1 Mem:72.18M (Peak 72.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 08
+Fra:1 Mem:72.20M (Peak 72.20M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 09
+Fra:1 Mem:72.21M (Peak 72.21M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 11
+Fra:1 Mem:72.23M (Peak 72.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 1 stripe 12
+Fra:1 Mem:72.24M (Peak 72.24M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 00
+Fra:1 Mem:72.69M (Peak 72.69M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 02
+Fra:1 Mem:72.69M (Peak 72.69M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 03
+Fra:1 Mem:72.70M (Peak 72.70M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 06
+Fra:1 Mem:72.70M (Peak 72.70M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 07
+Fra:1 Mem:72.71M (Peak 72.71M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 09
+Fra:1 Mem:72.72M (Peak 72.72M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 10
+Fra:1 Mem:72.72M (Peak 72.72M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 11
+Fra:1 Mem:72.73M (Peak 72.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 2 stripe 12
+Fra:1 Mem:72.73M (Peak 72.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 00
+Fra:1 Mem:72.74M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 01
+Fra:1 Mem:72.74M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 02
+Fra:1 Mem:72.74M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 03
+Fra:1 Mem:72.74M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 04
+Fra:1 Mem:72.31M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 06
+Fra:1 Mem:72.32M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 07
+Fra:1 Mem:72.32M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 09
+Fra:1 Mem:72.32M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 10
+Fra:1 Mem:72.32M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 11
+Fra:1 Mem:72.33M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 3 stripe 12
+Fra:1 Mem:72.33M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 00
+Fra:1 Mem:72.34M (Peak 72.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 01
+Fra:1 Mem:73.01M (Peak 73.01M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 02
+Fra:1 Mem:73.01M (Peak 73.01M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 04
+Fra:1 Mem:73.66M (Peak 73.66M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 05
+Fra:1 Mem:73.66M (Peak 73.66M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 06
+Fra:1 Mem:73.67M (Peak 73.67M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 07
+Fra:1 Mem:73.67M (Peak 73.67M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 08
+Fra:1 Mem:74.60M (Peak 74.60M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 4 stripe 11
+Fra:1 Mem:75.68M (Peak 75.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 00
+Fra:1 Mem:75.69M (Peak 75.69M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 01
+Fra:1 Mem:75.69M (Peak 75.69M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 03
+Fra:1 Mem:75.69M (Peak 75.69M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 05
+Fra:1 Mem:75.70M (Peak 75.70M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 06
+Fra:1 Mem:75.71M (Peak 75.71M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 07
+Fra:1 Mem:75.72M (Peak 75.72M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 11
+Fra:1 Mem:75.73M (Peak 75.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 5 stripe 12
+Fra:1 Mem:75.73M (Peak 75.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 00
+Fra:1 Mem:75.74M (Peak 75.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 02
+Fra:1 Mem:75.74M (Peak 75.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 04
+Fra:1 Mem:75.74M (Peak 75.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 06
+Fra:1 Mem:75.74M (Peak 75.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 07
+Fra:1 Mem:75.74M (Peak 75.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 08
+Fra:1 Mem:75.75M (Peak 75.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 09
+Fra:1 Mem:75.75M (Peak 75.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 10
+Fra:1 Mem:76.68M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 11
+Fra:1 Mem:76.04M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Candy 6 stripe 12
+Fra:1 Mem:76.05M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 arm 0
+Fra:1 Mem:76.05M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig
+Fra:1 Mem:76.06M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.001
+Fra:1 Mem:76.06M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.002
+Fra:1 Mem:76.06M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.003
+Fra:1 Mem:76.06M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 arm 2
+Fra:1 Mem:76.07M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.004
+Fra:1 Mem:76.07M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.005
+Fra:1 Mem:76.07M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.006
+Fra:1 Mem:76.09M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.007
+Fra:1 Mem:76.09M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.009
+Fra:1 Mem:76.09M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 arm 5
+Fra:1 Mem:76.09M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.010
+Fra:1 Mem:76.09M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 1 twig.011
+Fra:1 Mem:76.09M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig
+Fra:1 Mem:76.10M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.001
+Fra:1 Mem:76.11M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 arm 1
+Fra:1 Mem:76.11M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.003
+Fra:1 Mem:76.11M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 arm 2
+Fra:1 Mem:76.12M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.004
+Fra:1 Mem:76.12M (Peak 76.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 arm 3
+Fra:1 Mem:76.79M (Peak 76.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.007
+Fra:1 Mem:76.79M (Peak 76.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 arm 4
+Fra:1 Mem:76.79M (Peak 76.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.008
+Fra:1 Mem:76.79M (Peak 76.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.010
+Fra:1 Mem:77.72M (Peak 77.72M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 2 twig.011
+Fra:1 Mem:77.73M (Peak 77.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig
+Fra:1 Mem:77.73M (Peak 77.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 arm 1
+Fra:1 Mem:77.73M (Peak 77.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.002
+Fra:1 Mem:77.73M (Peak 77.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 arm 2
+Fra:1 Mem:77.74M (Peak 77.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.004
+Fra:1 Mem:77.74M (Peak 77.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.005
+Fra:1 Mem:77.74M (Peak 77.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.006
+Fra:1 Mem:77.74M (Peak 77.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.007
+Fra:1 Mem:77.75M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.008
+Fra:1 Mem:77.75M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.009
+Fra:1 Mem:77.75M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 arm 5
+Fra:1 Mem:77.75M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 3 twig.010
+Fra:1 Mem:77.09M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 arm 0
+Fra:1 Mem:77.09M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.001
+Fra:1 Mem:77.09M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.002
+Fra:1 Mem:77.10M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.003
+Fra:1 Mem:77.10M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.004
+Fra:1 Mem:77.10M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.005
+Fra:1 Mem:77.10M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 arm 3
+Fra:1 Mem:77.10M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.006
+Fra:1 Mem:77.11M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.007
+Fra:1 Mem:77.11M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.008
+Fra:1 Mem:77.11M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.009
+Fra:1 Mem:77.11M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 arm 5
+Fra:1 Mem:77.11M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 4 twig.011
+Fra:1 Mem:77.11M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 arm 0
+Fra:1 Mem:77.12M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig
+Fra:1 Mem:77.12M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.001
+Fra:1 Mem:77.12M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 arm 1
+Fra:1 Mem:77.12M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.002
+Fra:1 Mem:77.12M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.003
+Fra:1 Mem:77.12M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.005
+Fra:1 Mem:77.13M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 arm 3
+Fra:1 Mem:77.13M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy light string
+Fra:1 Mem:77.13M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 arm 4
+Fra:1 Mem:77.17M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.008
+Fra:1 Mem:77.17M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.009
+Fra:1 Mem:77.26M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 arm 5
+Fra:1 Mem:77.33M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.010
+Fra:1 Mem:77.33M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Snowflake 5 twig.011
+Fra:1 Mem:77.33M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 1 knot
+Fra:1 Mem:77.34M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 2 left
+Fra:1 Mem:77.34M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 2 knot
+Fra:1 Mem:77.38M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 3 left
+Fra:1 Mem:77.39M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 3 right
+Fra:1 Mem:77.40M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 3 knot
+Fra:1 Mem:77.40M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 4 left
+Fra:1 Mem:77.40M (Peak 77.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Velvet bow 4 right
+Fra:1 Mem:78.33M (Peak 78.33M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold star 01.001
+Fra:1 Mem:78.33M (Peak 78.33M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold star 02.001
+Fra:1 Mem:78.34M (Peak 78.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold star 03.001
+Fra:1 Mem:78.34M (Peak 78.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold star 04.001
+Fra:1 Mem:78.34M (Peak 78.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 1 cup
+Fra:1 Mem:78.34M (Peak 78.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 1 hanger
+Fra:1 Mem:78.35M (Peak 78.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 2 hanger
+Fra:1 Mem:78.35M (Peak 78.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 2 clapper
+Fra:1 Mem:78.35M (Peak 78.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 3 clapper
+Fra:1 Mem:78.35M (Peak 78.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bell 3 hanger
+Fra:1 Mem:78.47M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gold garland
+Fra:1 Mem:77.87M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 01
+Fra:1 Mem:77.87M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 02
+Fra:1 Mem:77.87M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 03
+Fra:1 Mem:77.87M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 06
+Fra:1 Mem:77.88M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 07
+Fra:1 Mem:77.88M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 10
+Fra:1 Mem:77.88M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 11
+Fra:1 Mem:77.89M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 13
+Fra:1 Mem:77.89M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 15
+Fra:1 Mem:77.91M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 16
+Fra:1 Mem:77.92M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 17
+Fra:1 Mem:77.92M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 18
+Fra:1 Mem:77.92M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 21
+Fra:1 Mem:77.93M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 22
+Fra:1 Mem:77.94M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 24
+Fra:1 Mem:77.94M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 25
+Fra:1 Mem:77.94M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 26
+Fra:1 Mem:77.95M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 28
+Fra:1 Mem:77.95M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 30
+Fra:1 Mem:77.96M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 31
+Fra:1 Mem:77.96M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 34
+Fra:1 Mem:77.96M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 35
+Fra:1 Mem:77.97M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 36
+Fra:1 Mem:77.98M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 37
+Fra:1 Mem:77.98M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 39
+Fra:1 Mem:77.99M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 41
+Fra:1 Mem:77.99M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 44
+Fra:1 Mem:77.99M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 45
+Fra:1 Mem:78.00M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 46
+Fra:1 Mem:78.00M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 47
+Fra:1 Mem:78.01M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 48
+Fra:1 Mem:78.01M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 50
+Fra:1 Mem:78.01M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 52
+Fra:1 Mem:78.01M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 53
+Fra:1 Mem:78.02M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 55
+Fra:1 Mem:78.03M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 56
+Fra:1 Mem:78.03M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 58
+Fra:1 Mem:78.03M (Peak 78.47M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fairy bulb 59
+Fra:1 Mem:78.03M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 01
+Fra:1 Mem:78.04M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 02
+Fra:1 Mem:78.04M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 04
+Fra:1 Mem:78.05M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 06
+Fra:1 Mem:78.05M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 08
+Fra:1 Mem:78.06M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 09
+Fra:1 Mem:78.06M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 10
+Fra:1 Mem:78.06M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 12
+Fra:1 Mem:78.07M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 13
+Fra:1 Mem:78.07M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bauble 14
+Fra:1 Mem:78.07M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Christmas star
+Fra:1 Mem:78.08M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Champagne fill
+Fra:1 Mem:78.08M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Star warm halo
+Fra:1 Mem:78.17M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:64.70M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:64.70M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:64.70M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:64.70M (Peak 78.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:64.80M (Peak 78.47M) | Time:00:00.03 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:64.80M (Peak 78.47M) | Time:00:00.03 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:64.80M (Peak 78.47M) | Time:00:00.03 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:64.80M (Peak 78.47M) | Time:00:00.03 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:64.80M (Peak 78.47M) | Time:00:00.03 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:64.80M (Peak 78.47M) | Time:00:00.03 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:64.88M (Peak 78.47M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:64.88M (Peak 78.47M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:64.88M (Peak 78.47M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:64.88M (Peak 78.47M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:64.88M (Peak 78.47M) | Time:00:00.03 | Mem:0.09M, Peak:0.09M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:67.30M (Peak 78.47M) | Time:00:00.03 | Mem:0.11M, Peak:0.11M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:67.26M (Peak 78.47M) | Time:00:00.03 | Mem:2.47M, Peak:2.47M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:67.26M (Peak 78.47M) | Time:00:00.03 | Mem:2.47M, Peak:2.47M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:67.26M (Peak 78.47M) | Time:00:00.03 | Mem:9.75M, Peak:9.75M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:67.26M (Peak 78.47M) | Time:00:00.04 | Mem:17.66M, Peak:24.94M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:67.26M (Peak 78.47M) | Time:00:00.04 | Mem:17.66M, Peak:24.94M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:75.62M (Peak 78.47M) | Time:00:00.04 | Mem:17.66M, Peak:24.94M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:75.62M (Peak 78.47M) | Time:00:00.04 | Mem:26.02M, Peak:26.02M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:75.62M (Peak 78.47M) | Time:00:00.04 | Mem:26.02M, Peak:26.02M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:75.62M (Peak 78.47M) | Time:00:00.04 | Mem:26.02M, Peak:26.02M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:75.62M (Peak 78.47M) | Time:00:00.04 | Mem:26.02M, Peak:26.02M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:75.62M (Peak 78.47M) | Time:00:00.04 | Mem:26.02M, Peak:26.02M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:75.62M (Peak 78.47M) | Time:00:00.04 | Mem:26.10M, Peak:26.10M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:75.62M (Peak 78.47M) | Time:00:00.04 | Mem:26.10M, Peak:26.10M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:76.62M (Peak 78.47M) | Time:00:00.05 | Mem:27.10M, Peak:27.10M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:76.62M (Peak 78.47M) | Time:00:00.05 | Mem:27.10M, Peak:27.10M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:76.62M (Peak 78.47M) | Time:00:00.05 | Mem:27.02M, Peak:27.10M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:76.62M (Peak 78.47M) | Time:00:00.05 | Mem:27.10M, Peak:27.10M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:76.62M (Peak 78.47M) | Time:00:00.05 | Mem:27.10M, Peak:27.10M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:76.63M (Peak 78.47M) | Time:00:00.05 | Mem:27.10M, Peak:27.10M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:76.63M (Peak 78.47M) | Time:00:00.05 | Mem:27.10M, Peak:27.10M | Scene, ViewLayer | Sample 0/64
+Fra:1 Mem:167.64M (Peak 167.64M) | Time:00:00.24 | Remaining:00:12.17 | Mem:117.70M, Peak:117.70M | Scene, ViewLayer | Sample 1/64
+Fra:1 Mem:205.79M (Peak 263.02M) | Time:00:13.44 | Mem:117.70M, Peak:117.70M | Scene, ViewLayer | Sample 64/64
+Fra:1 Mem:205.79M (Peak 263.02M) | Time:00:13.44 | Mem:117.70M, Peak:117.70M | Scene, ViewLayer | Finished
+Fra:1 Mem:89.53M (Peak 263.02M) | Time:00:13.45 | Compositing
+Saved: 'C:\Users\jiapeng\Desktop\imgs\renders\christmas-tree-web.png'
+Time: 00:13.59 (Saving: 00:00.10)
+
+[tree] foliage blades: 17266, faces/surfaces: 138128
+Info: Saved as "christmas_tree.blend"
+[tree] saved scene: C:\Users\jiapeng\Desktop\imgs\blender\christmas_tree.blend
+[tree] rendered preview: C:\Users\jiapeng\Desktop\imgs\renders\christmas-tree-preview.png
+[tree] rendered transparent web asset: C:\Users\jiapeng\Desktop\imgs\renders\christmas-tree-web.png
+
+Blender quit
